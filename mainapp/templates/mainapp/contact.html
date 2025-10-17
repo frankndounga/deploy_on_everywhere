@@ -1,0 +1,13 @@
+{% extends 'mainapp/base.html' %}
+{% load static %}
+
+{% block othercss %}
+    <link rel="stylesheet" href="{% static 'mainapp/contact.css' %}">
+{% endblock othercss %}
+{% block content %}
+    <h1>This is the contact page of the Django website</h1>
+    <form action="" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+    </form>
+{% endblock content %}

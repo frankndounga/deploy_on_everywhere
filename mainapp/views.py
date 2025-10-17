@@ -1,8 +1,18 @@
 from django.shortcuts import render
-from django.http import HttpResponse
+from . import forms
 
 # Create your views here.
 
 def hello(request):
-    return HttpResponse('<h1>Hello World</h1>')
+    name = 'Frank from Django'
+    title = 'Home'
+    return render(request, 'mainapp/hello.html', {'name': name, 'title': title})
 
+def about(request):
+    return render(request, 'mainapp/about.html')
+
+def contact(request):
+    form = forms.ContactForm
+    title = 'Contat'
+    
+    return render(request, 'mainapp/contact.html', {'form': form, 'title': title})

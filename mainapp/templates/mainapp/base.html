@@ -1,0 +1,28 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% if title %}
+        <title>{{ title }}</title>
+    {% else %}
+        <title>Flask application</title>
+    {% endif %}
+    <link rel="stylesheet" href="{% static 'mainapp/style.css' %}">
+    {% block othercss %}{% endblock othercss %}
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="navlinks">
+                <li><a href="{% url 'hello-page' %}" class="navlink">home</a></li>
+                <li><a href="{% url 'about-page' %}" class="navlink">about</a></li>
+                <li><a href="{% url 'contact-page' %}" class="navlink">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    {% block content %}{% endblock content %}
+</body>
+</html>

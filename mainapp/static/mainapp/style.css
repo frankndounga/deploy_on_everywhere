@@ -1,0 +1,21 @@
+body {
+    font-family: sans-serif;
+    background-color: #eee;
+    color: #333;
+}
+
+header {
+    padding: 20px;
+}
+.navlinks {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 1.1rem;
+    list-style: none;
+    gap: 10px;
+}
+.navlink {
+    color: inherit;
+    text-decoration: none;
+}

@@ -21,5 +21,7 @@ from mainapp import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.hello, name='hello')
+    path('', views.hello, name='hello-page'),
+    path('about/', views.about, name='about-page'),
+    path('contact/', views.contact, name='contact-page'),
 ]
