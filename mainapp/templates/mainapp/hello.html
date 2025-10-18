@@ -1,10 +1,12 @@
-{% extends 'mainapp/base.html' %}
+{% extends 'base.html' %}
 {% load mainapp_extras %}
 
 {% block content %}
-    <h1>This is the home page from the Django application</h1>
-    <p>thank you for this home Django page</p>
-    <p>You are {{ name|reverse_string }}</p>
+    <div class="container">
+        <h1>This is the home page from the Django application</h1>
+        <p>thank you for this home Django page</p>
+        <p>You are {{ name|reverse_string }}</p>
+    </div>
 {% endblock content %}
 
 

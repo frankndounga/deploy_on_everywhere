@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+    
+<div class="container mt-5">
+    <div class="row">
+        <div class="col">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae deserunt molestiae nemo, voluptatum sequi nisi autem et. Ab officiis ducimus, suscipit modi explicabo iusto, vel iure fuga tenetur vero dolorum distinctio? Obcaecati architecto dolores porro? Ullam officiis aliquid ab distinctio dolorum? Accusamus perspiciatis aliquid commodi non eos. Necessitatibus, exercitationem eaque.</p>
+        </div>
+        <div class="col">
+        <h1>Sign up</h1>
+        <form action="" method="post">
+            {% csrf_token %}
+            {% crispy form %}
+            <button type="submit" class="btn btn-primary">Sign up</button>
+        </form>
+        </div>
+    </div>
+</div>
+
+{% endblock content %}

@@ -16,4 +16,3 @@ def contact(request):
     title = 'Contact'
     
     return render(request, 'mainapp/contact.html', {'form': form, 'title': title})
-

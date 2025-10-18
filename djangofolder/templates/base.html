@@ -6,13 +6,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {% if title %}
-        <title>Djang0 - {{ title }}</title>
+        <title>Django - {{ title }}</title>
     {% else %}
-        <title>Flask application</title>
+        <title>Django application</title>
     {% endif %}
-    <link rel="stylesheet" href="{% static 'mainapp/bootstrap/css/bootstrap.css' %}">
-    <script src="{% static 'mainapp/bootstrap/js/bootstrap.js' %}"></script>
-    <link rel="stylesheet" href="{% static 'mainapp/style.css' %}">
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.css' %}">
+    <script src="{% static 'bootstrap/js/bootstrap.js' %}"></script>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
     {% block othercss %}{% endblock othercss %}
 </head>
 <body>
@@ -22,6 +22,7 @@
                 <li><a href="{% url 'hello-page' %}" class="navlink">home</a></li>
                 <li><a href="{% url 'about-page' %}" class="navlink">about</a></li>
                 <li><a href="{% url 'contact-page' %}" class="navlink">contact</a></li>
+                <li><a href="{% url 'signup-page' %}" class="navlink">signup</a></li>
             </ul>
         </nav>
     </header>
