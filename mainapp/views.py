@@ -13,6 +13,7 @@ def about(request):
 
 def contact(request):
     form = forms.ContactForm
-    title = 'Contat'
+    title = 'Contact'
     
     return render(request, 'mainapp/contact.html', {'form': form, 'title': title})
+

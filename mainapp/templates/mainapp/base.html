@@ -6,10 +6,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {% if title %}
-        <title>{{ title }}</title>
+        <title>Djang0 - {{ title }}</title>
     {% else %}
         <title>Flask application</title>
     {% endif %}
+    <link rel="stylesheet" href="{% static 'mainapp/bootstrap/css/bootstrap.css' %}">
+    <script src="{% static 'mainapp/bootstrap/js/bootstrap.js' %}"></script>
     <link rel="stylesheet" href="{% static 'mainapp/style.css' %}">
     {% block othercss %}{% endblock othercss %}
 </head>
