@@ -2,17 +2,12 @@
 {% load static %}
 {% load crispy_forms_tags %}
 
-{% block othercss %}
-    <link rel="stylesheet" href="{% static 'mainapp/contact.css' %}">
-{% endblock othercss %}
 {% block content %}
     <div class="container">
         <h1>This is the contact page of the Django website</h1>
-        <form action="" method="post">
-            {% csrf_token %}
-            {% crispy form %}
-            <button type="submit" class="btn btn-primary">Submit</button>
-        </form>
+        
+        {% crispy form %}
+            
     </div>
     
 {% endblock content %}
